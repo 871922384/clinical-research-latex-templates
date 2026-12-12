@@ -1,0 +1,168 @@
+% ---------------------------------------------------------------------------
+% Template 03: Systematic review and meta-analysis (PRISMA 2020 structure)
+% All counts and effects are synthetic placeholders. No real studies.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{A Synthetic Systematic Review and Meta-Analysis of a Placeholder Question: A PRISMA 2020-Structured Template}}
+\author{\synthetic{} Review Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a PRISMA 2020-structured systematic review. It contains no real studies and no clinical findings.
+
+\textbf{Methods.} We searched \placeholder{databases} from inception to \placeholder{search date}. Eligible studies were \placeholder{eligibility criteria}. Two reviewers independently screened records and assessed risk of bias with \placeholder{RoB 2}. We pooled \placeholder{effect measure} with a \placeholder{random-effects} model and assessed heterogeneity with $I^2$ and $\tau^2$.
+
+\textbf{Results.} We identified \placeholder{N} records, screened \placeholder{N} and included \placeholder{k} studies with \placeholder{N participants} participants. The pooled \placeholder{effect measure} was \placeholder{estimate} (95\% CI \placeholder{CI low} to \placeholder{CI high}); $I^2$ was \placeholder{I2}\%.
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every count and estimate with real review data and complete all 27 PRISMA 2020 items.
+\end{abstract}
+
+\section{Introduction}
+% PRISMA 2020 items 3-4: rationale and objectives.
+State why the question matters, what previous reviews found and what remains uncertain. Then state the review question in PICO form and list the primary and secondary outcomes. Cite the background with \citep{synth2023prisma,synth2022reporting}.
+
+\section{Methods}
+\subsection{Eligibility criteria}
+% PRISMA 2020 item 5.
+Studies were eligible if they \placeholder{population}, \placeholder{intervention or exposure}, \placeholder{comparator} and \placeholder{outcome}. We excluded \placeholder{exclusion criteria}. State whether study design, language, publication year or publication status was restricted.
+
+\subsection{Information sources and search strategy}
+% PRISMA 2020 items 6-7.
+We searched \placeholder{database 1}, \placeholder{database 2} and \placeholder{register} from inception to \placeholder{search date}. The full search string for each source is reported in Supplementary Table \placeholder{S1}. The search was peer reviewed by \placeholder{reviewer} on \placeholder{date}. No language limit was applied.
+
+\subsection{Selection process}
+% PRISMA 2020 item 8.
+Two reviewers independently screened titles and abstracts, then full texts. Disagreements were resolved by \placeholder{consensus or a third reviewer}. Agreement was \placeholder{kappa value}. Records excluded at full text were logged with a reason.
+
+\subsection{Data collection and items}
+% PRISMA 2020 items 9-10.
+Two reviewers independently extracted \placeholder{study, population, intervention, comparator, outcome, effect estimate and adjustment variables}. Disagreements were resolved by \placeholder{method}. Authors were contacted for missing data on \placeholder{date}; \placeholder{n} responses were received.
+
+\subsection{Risk of bias}
+% PRISMA 2020 item 11.
+Risk of bias was assessed with \placeholder{RoB 2 for randomised trials or ROBINS-I for non-randomised studies}. Two reviewers independently judged each domain as low, some concerns or high. The assessment date and algorithm version are reported with the figure.
+
+\subsection{Effect measures and synthesis}
+% PRISMA 2020 items 12-13.
+The effect measure was \placeholder{risk ratio, odds ratio, hazard ratio or mean difference}. We pooled estimates with a \placeholder{DerSimonian-Laird random-effects} model. Heterogeneity was quantified with $I^2$, $\tau^2$ and the Q test. Prespecified subgroup analyses were \placeholder{subgroup 1} and \placeholder{subgroup 2}. A sensitivity analysis excluded studies at high risk of bias.
+
+\subsection{Reporting bias and certainty}
+% PRISMA 2020 items 14-15.
+Small-study effects were assessed with a funnel plot and Egger's test when at least ten studies were available. Certainty of evidence was assessed with GRADE for each outcome. Report the certainty domain judgements, not only the final label.
+
+\section{Results}
+\subsection{Study selection}
+% PRISMA 2020 item 16: counts must satisfy the flow identities.
+Table \ref{tab:flow} reports the PRISMA 2020 flow. The four identities are: identified total equals database plus register records; screened equals identified minus duplicates; assessed equals screened minus excluded and not retrieved; included equals assessed minus reports excluded.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic PRISMA 2020 flow with conservation counts.}
+\label{tab:flow}
+\begin{tabular}{@{}p{2.8cm}p{7.6cm}r@{}}
+\toprule
+Stage & Box & n \\
+\midrule
+Identification & Records from databases & \placeholder{0000} \\
+Identification & Records from registers & \placeholder{000} \\
+Identification & Total identified & \placeholder{0000} \\
+Identification & Duplicates removed & \placeholder{000} \\
+Screening & Records screened & \placeholder{0000} \\
+Screening & Records excluded at title and abstract & \placeholder{0000} \\
+Eligibility & Reports sought for retrieval & \placeholder{000} \\
+Eligibility & Reports not retrieved & \placeholder{00} \\
+Eligibility & Reports assessed for eligibility & \placeholder{000} \\
+Eligibility & Reports excluded after full text & \placeholder{000} \\
+Included & Studies included in the review & \placeholder{00} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Study characteristics}
+% PRISMA 2020 item 17.
+Table \placeholder{S2} summarises design, population, sample size, intervention, comparator, follow-up and outcomes for each included study. Cite each study in the table or its footnote.
+
+\subsection{Risk of bias}
+% PRISMA 2020 item 18.
+Table \ref{tab:rob} reports the RoB 2 judgements. Report the overall judgement per study and the domain that drove it.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic Cochrane RoB 2 traffic-light table.}
+\label{tab:rob}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Study & D1 & D2 & D3 & D4 & D5 \\
+\midrule
+Study 01 & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} & \colorbox{yellow!30}{Some} & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} \\
+Study 02 & \colorbox{yellow!30}{Some} & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} & \colorbox{red!25}{High} & \colorbox{yellow!30}{Some} \\
+Study 03 & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} & \colorbox{green!25}{Low} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Results of individual studies and syntheses}
+% PRISMA 2020 items 19-20.
+Table \ref{tab:forest} is a forest-plot placeholder. Replace the bars with a real forest plot generated from the extracted estimates. Report the pooled estimate, the prediction interval and the heterogeneity statistics.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic forest-plot placeholder (effect and 95\% CI).}
+\label{tab:forest}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Study & Effect & 95\% CI & Weight (\%) & Plot \\
+\midrule
+Study 01 & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} & \placeholder{00.0} & \rule{1.4cm}{4pt} \\
+Study 02 & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} & \placeholder{00.0} & \rule{1.0cm}{4pt} \\
+Study 03 & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} & \placeholder{00.0} & \rule{1.8cm}{4pt} \\
+Pooled & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} & 100.0 & \rule{1.2cm}{6pt} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reporting biases and certainty}
+% PRISMA 2020 items 21-22.
+Report the funnel plot, Egger's test and the GRADE summary-of-findings table. State the certainty for each outcome and the reasons for downgrading or upgrading.
+
+\section{Discussion}
+% PRISMA 2020 items 23-24.
+Summarise the main finding, compare it with previous reviews, and discuss the limitations of the evidence and of the review process. Distinguish the certainty of evidence from the size of the pooled effect.
+
+\section{Other information}
+% PRISMA 2020 items 25-27.
+\textbf{Registration.} \placeholder{registry and number, or state that the review was not registered}.\\
+\textbf{Support.} \placeholder{funder and role}.\\
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Data availability.} \placeholder{statement}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

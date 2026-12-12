@@ -1,0 +1,173 @@
+% ---------------------------------------------------------------------------
+% Template 05: Clinical prediction model (TRIPOD structure)
+% All data are synthetic placeholders. No real participants.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{Development and Validation of a Synthetic Clinical Prediction Model for a Placeholder Outcome: A TRIPOD-Structured Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a TRIPOD-structured prediction-model report. It contains no real participants and no clinical findings.
+
+\textbf{Methods.} We developed a model for \placeholder{outcome} in \placeholder{population} using data from \placeholder{development setting} (\placeholder{N development} participants) and validated it in \placeholder{validation setting} (\placeholder{N validation} participants). Candidate predictors were \placeholder{predictors}. The model was fitted with \placeholder{logistic or Cox regression} and evaluated for discrimination, calibration and clinical utility.
+
+\textbf{Results.} The development model had an area under the curve of \placeholder{AUC development} (95\% CI \placeholder{lower} to \placeholder{upper}) and a calibration slope of \placeholder{slope}. In validation, the area under the curve was \placeholder{AUC validation} (95\% CI \placeholder{lower} to \placeholder{upper}) and the calibration slope was \placeholder{slope}.
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every value with real data and report all TRIPOD items, including the full model equation and the intended clinical use.
+\end{abstract}
+
+\section{Introduction}
+% TRIPOD items 1-3: identification, background, objectives.
+State the clinical problem, the existing prediction models and the gap. Then state whether the study develops a new model, validates an existing model or updates one. Cite the background with \citep{synth2023tripod,synth2024methods}.
+
+\section{Methods}
+\subsection{Source of data and participants}
+% TRIPOD items 4-5: source of data, participants, setting.
+Data came from \placeholder{cohort or registry} at \placeholder{setting} between \placeholder{start date} and \placeholder{end date}. Eligible participants were \placeholder{eligibility criteria}. We excluded \placeholder{exclusion criteria}. The development and validation samples were \placeholder{separate or split by time or centre}.
+
+\subsection{Outcome and predictors}
+% TRIPOD items 6-7: outcome, predictors.
+The outcome was \placeholder{outcome}, defined as \placeholder{definition} within \placeholder{time horizon}. Candidate predictors were \placeholder{predictor 1}, \placeholder{predictor 2} and \placeholder{predictor 3}. Predictors were selected because \placeholder{rationale}; all were measured before the outcome.
+
+\subsection{Sample size and missing data}
+% TRIPOD items 8-9: sample size, missing data.
+The sample size was based on \placeholder{events per variable or a formal criterion}. We observed \placeholder{events} events. Missing predictor values were handled by \placeholder{multiple imputation} with \placeholder{m} imputations; the proportion missing was \placeholder{percentage}\%.
+
+\subsection{Model development}
+% TRIPOD items 10-12: model building, performance, model specification.
+The model was fitted with \placeholder{logistic regression} using \placeholder{penalisation}. Predictor selection followed \placeholder{prespecified rule}. We report the full model equation, including the intercept and every coefficient, so that the model can be reproduced. Apparent performance was corrected for optimism with \placeholder{bootstrap} (\placeholder{B} resamples).
+
+\subsection{Model validation and performance}
+% TRIPOD items 13-16: validation, discrimination, calibration, clinical utility.
+Discrimination was assessed with the area under the receiver operating characteristic curve. Calibration was assessed with a calibration plot, calibration slope and calibration intercept. Clinical utility was assessed with decision-curve analysis across threshold probabilities from \placeholder{range}. We followed the TRIPOD reporting checklist and the TRIPOD prediction-model presentation guidance.
+
+\section{Results}
+\subsection{Participants and outcome}
+% TRIPOD items 17-18: participants, outcome.
+Table \ref{tab:cohort} reports the development and validation cohorts. The outcome occurred in \placeholder{n} of \placeholder{N} participants in development and \placeholder{n} of \placeholder{N} in validation.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic development and validation cohort characteristics.}
+\label{tab:cohort}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Characteristic & Development (n = \placeholder{N}) & Validation (n = \placeholder{N}) & Missing, n \\
+\midrule
+Age, years, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & \placeholder{0} \\
+Female sex, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0} \\
+Predictor 1, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & \placeholder{0} \\
+Predictor 2, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0} \\
+Outcome events, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Model specification}
+% TRIPOD item 19: full model equation.
+Table \ref{tab:coefficients} reports the coefficients. The linear predictor is the sum of the intercept and each coefficient multiplied by its predictor value. Report the exact transformation for any continuous predictor.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic model coefficients and apparent performance.}
+\label{tab:coefficients}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Term & Coefficient & Standard error & Odds ratio (95\% CI) \\
+\midrule
+Intercept & \placeholder{0.000} & \placeholder{0.000} & -- \\
+Age, per year & \placeholder{0.000} & \placeholder{0.000} & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) \\
+Female sex & \placeholder{0.000} & \placeholder{0.000} & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) \\
+Predictor 1, per unit & \placeholder{0.000} & \placeholder{0.000} & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) \\
+Predictor 2 & \placeholder{0.000} & \placeholder{0.000} & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Performance}
+% TRIPOD items 20-22: discrimination, calibration, clinical utility.
+Table \ref{tab:performance} reports discrimination and calibration in development and validation. Figure \ref{fig:calibration} is a calibration-plot placeholder. Figure \ref{fig:dca} is a decision-curve placeholder.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic discrimination and calibration in development and validation.}
+\label{tab:performance}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Measure & Development & Validation & Interpretation \\
+\midrule
+Area under the ROC curve & \placeholder{0.00} & \placeholder{0.00} & \placeholder{good, moderate or poor} \\
+Calibration slope & \placeholder{0.00} & \placeholder{0.00} & 1.0 is ideal \\
+Calibration intercept & \placeholder{0.00} & \placeholder{0.00} & 0.0 is ideal \\
+Brier score & \placeholder{0.000} & \placeholder{0.000} & Lower is better \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.88\textwidth}
+\centering
+\textbf{Calibration-plot placeholder}\\[4pt]
+Plot observed risk (y-axis) against predicted risk (x-axis).\\
+Add the 45-degree reference line and a smooth calibration curve.
+\end{minipage}}
+\caption{Synthetic calibration-plot placeholder.}
+\label{fig:calibration}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.88\textwidth}
+\centering
+\textbf{Decision-curve placeholder}\\[4pt]
+Plot net benefit (y-axis) against threshold probability (x-axis).\\
+Compare the model, treat-all and treat-none strategies.
+\end{minipage}}
+\caption{Synthetic decision-curve placeholder.}
+\label{fig:dca}
+\end{figure}
+
+\section{Discussion}
+% TRIPOD items 23-25: limitations, interpretation, implications.
+State the intended clinical use and the population in which the model was developed. Discuss overfitting, transportability, missing data and the difference between predicted risk and a treatment recommendation. Do not present the model as a stand-alone decision rule.
+
+\section{Other information}
+% TRIPOD items 26-27: supplementary information, funding.
+\textbf{Protocol.} \placeholder{access statement}.\\
+\textbf{Registration.} \placeholder{registry and number, or state that the study was not registered}.\\
+\textbf{Funding.} \placeholder{funder and role}.\\
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Data and code availability.} \placeholder{statement}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

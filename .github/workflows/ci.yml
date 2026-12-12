@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  structure:
+    name: Structure and compliance (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run standard-library test suite
+        run: python3 -m unittest discover -s tests -v
+
+  latex:
+    name: pdflatex build of all eight templates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install a minimal TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-latex-base \
+            texlive-latex-recommended \
+            texlive-latex-extra \
+            texlive-bibtex-extra \
+            texlive-fonts-recommended
+      - name: Compile every template
+        run: |
+          for dir in templates/*/; do
+            echo "==> $dir"
+            make -C "$dir"
+          done
+      - name: Confirm every PDF exists and is non-empty
+        run: |
+          for dir in templates/*/; do
+            test -s "$dir/main.pdf"
+            echo "OK $dir/main.pdf"
+          done

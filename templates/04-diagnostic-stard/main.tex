@@ -1,0 +1,170 @@
+% ---------------------------------------------------------------------------
+% Template 04: Diagnostic accuracy study (STARD 2015 structure)
+% All data are synthetic placeholders. No real participants or specimens.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{A Synthetic Diagnostic Accuracy Study of a Placeholder Index Test: A STARD 2015-Structured Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a STARD 2015-structured diagnostic accuracy report. It contains no real participants and no clinical findings.
+
+\textbf{Methods.} We prospectively enrolled \placeholder{N} consecutive participants with \placeholder{clinical presentation} at \placeholder{setting} between \placeholder{start date} and \placeholder{end date}. The index test was \placeholder{index test}; the reference standard was \placeholder{reference standard}. Sensitivity, specificity and likelihood ratios were calculated with 95\% confidence intervals.
+
+\textbf{Results.} Of \placeholder{N} participants, \placeholder{n} had the target condition. The index test had a sensitivity of \placeholder{sensitivity}\% (95\% CI \placeholder{lower} to \placeholder{upper}) and a specificity of \placeholder{specificity}\% (95\% CI \placeholder{lower} to \placeholder{upper}). The area under the ROC curve was \placeholder{AUC} (95\% CI \placeholder{lower} to \placeholder{upper}).
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every value with real study data and report all STARD 2015 items, including the flow of participants and the reference-standard rationale.
+\end{abstract}
+
+\section{Introduction}
+% STARD 2015 items 1-3: identification, background, objectives.
+State the clinical question, the intended use of the index test and what is already known about its accuracy. Then state the objective and the target condition. Cite the background with \citep{synth2022stard,synth2024methods}.
+
+\section{Methods}
+\subsection{Study design and participants}
+% STARD 2015 items 4-6: design, participants, setting.
+This was a \placeholder{prospective} diagnostic accuracy study. Participants were \placeholder{consecutive or random} attendees at \placeholder{setting} between \placeholder{start date} and \placeholder{end date}. Eligibility criteria were \placeholder{inclusion criteria}; exclusions were \placeholder{exclusion criteria}. State whether participants were suspected cases, screening cases or a mixed population.
+
+\subsection{Index test and reference standard}
+% STARD 2015 items 7-10: index test, reference standard, rationale, blinding.
+The index test was \placeholder{index test}, performed by \placeholder{operator} using \placeholder{protocol}. The reference standard was \placeholder{reference standard}, defined as \placeholder{definition}. The rationale for choosing the reference standard was \placeholder{rationale}. Index test readers were \placeholder{blinded or not blinded} to the reference standard; reference-standard assessors were \placeholder{blinded or not blinded} to the index test.
+
+\subsection{Flow and timing}
+% STARD 2015 items 11-13: flow, timing, interval.
+Report the participant flow from eligibility to the final diagnosis, the interval between the index test and the reference standard, and the handling of indeterminate or missing results. A flow diagram is expected; Table \ref{tab:flow} is a placeholder.
+
+\subsection{Statistical methods}
+% STARD 2015 items 14-15: methods for accuracy and variability.
+Sensitivity, specificity, positive and negative likelihood ratios, and predictive values were calculated from the 2x2 table with exact or Wilson confidence intervals. Receiver operating characteristic analysis used the \placeholder{DeLong} method. Decision-curve analysis used \placeholder{net benefit} across threshold probabilities from \placeholder{range}. Prespecified subgroups were \placeholder{subgroup 1} and \placeholder{subgroup 2}.
+
+\section{Results}
+\subsection{Participants and flow}
+% STARD 2015 items 16-17: participant flow and time interval.
+Of \placeholder{N assessed} participants assessed, \placeholder{N included} were included and \placeholder{N analysed} were analysed. The median interval between tests was \placeholder{days} days (range \placeholder{range}). Table \ref{tab:flow} summarises the flow.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic participant flow for a diagnostic accuracy study.}
+\label{tab:flow}
+\begin{tabular}{@{}p{6.5cm}r@{}}
+\toprule
+Stage & n \\
+\midrule
+Participants assessed for eligibility & \placeholder{000} \\
+Excluded before index test & \placeholder{00} \\
+Participants who received the index test & \placeholder{000} \\
+Participants who received the reference standard & \placeholder{000} \\
+Participants with an indeterminate index test & \placeholder{00} \\
+Participants included in the 2x2 analysis & \placeholder{000} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Test results and accuracy}
+% STARD 2015 items 18-23: 2x2 table, accuracy, uncertainty, adverse events.
+Table \ref{tab:twobytwo} reports the 2x2 table. Table \ref{tab:accuracy} reports accuracy measures with 95\% confidence intervals.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic 2x2 table for the index test against the reference standard.}
+\label{tab:twobytwo}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Reference standard positive & Reference standard negative \\
+\midrule
+Index test positive & True positive: \placeholder{TP} & False positive: \placeholder{FP} \\
+Index test negative & False negative: \placeholder{FN} & True negative: \placeholder{TN} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic diagnostic accuracy measures with 95\% confidence intervals.}
+\label{tab:accuracy}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Measure & Estimate & 95\% CI \\
+\midrule
+Sensitivity & \placeholder{00.0}\% & \placeholder{00.0} to \placeholder{00.0} \\
+Specificity & \placeholder{00.0}\% & \placeholder{00.0} to \placeholder{00.0} \\
+Positive likelihood ratio & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} \\
+Negative likelihood ratio & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} \\
+Positive predictive value & \placeholder{00.0}\% & \placeholder{00.0} to \placeholder{00.0} \\
+Negative predictive value & \placeholder{00.0}\% & \placeholder{00.0} to \placeholder{00.0} \\
+Area under the ROC curve & \placeholder{0.00} & \placeholder{0.00} to \placeholder{0.00} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{ROC and decision-curve placeholders}
+% STARD 2015 item 21: report how uncertainty was handled.
+Figure \ref{fig:roc} is a placeholder for the ROC curve. Figure \ref{fig:dca} is a placeholder for the decision-curve analysis. Replace each box with a vector figure generated from the analysis code.
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.88\textwidth}
+\centering
+\textbf{ROC curve placeholder}\\[4pt]
+Plot sensitivity (y-axis) against 1 minus specificity (x-axis).\\
+Mark the operating point and the area under the curve.
+\end{minipage}}
+\caption{Synthetic ROC curve placeholder.}
+\label{fig:roc}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.88\textwidth}
+\centering
+\textbf{Decision-curve placeholder}\\[4pt]
+Plot net benefit (y-axis) against threshold probability (x-axis).\\
+Include the treat-all, treat-none and index-test strategies.
+\end{minipage}}
+\caption{Synthetic decision-curve placeholder.}
+\label{fig:dca}
+\end{figure}
+
+\section{Discussion}
+% STARD 2015 items 24-25: limitations and implications.
+State the principal accuracy finding, compare it with previous studies, and discuss the limitations of the reference standard, the spectrum of participants and the interval between tests. Distinguish diagnostic accuracy from clinical utility. Do not present the test as a stand-alone diagnosis.
+
+\section{Other information}
+% STARD 2015 items 26-30: registration, protocol, funding, data.
+\textbf{Registration.} \placeholder{registry and number, or state that the study was not registered}.\\
+\textbf{Protocol.} \placeholder{access statement}.\\
+\textbf{Funding.} \placeholder{funder and role}.\\
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Data availability.} \placeholder{statement}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

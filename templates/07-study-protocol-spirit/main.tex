@@ -1,0 +1,154 @@
+% ---------------------------------------------------------------------------
+% Template 07: Clinical study protocol (SPIRIT structure)
+% All details are synthetic placeholders. No real trial or institution.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{Protocol for a Synthetic Randomised Trial of a Placeholder Intervention: A SPIRIT-Structured Template}}
+\author{\synthetic{} Trial Group\\\placeholder{Sponsor} \and \placeholder{Institution}}
+\date{Protocol version \placeholder{1.0}, \today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a SPIRIT-structured clinical trial protocol. It contains no real trial and no clinical findings.
+
+\textbf{Methods.} A \placeholder{design} randomised trial will compare \placeholder{intervention} with \placeholder{comparator} in \placeholder{N total} participants with \placeholder{condition}. The primary outcome is \placeholder{primary outcome} at \placeholder{time point}.
+
+\textbf{Discussion.} This template illustrates the required protocol structure only. Replace every placeholder with the approved protocol content and report all SPIRIT items.
+\end{abstract}
+
+\section{Administrative information}
+% SPIRIT items 1-4: title, trial registration, protocol version, funding.
+\textbf{Title.} A \placeholder{design} trial of \placeholder{intervention} versus \placeholder{comparator} in \placeholder{population}.
+
+\textbf{Registration.} \placeholder{registry and number, or state that registration is pending}.
+
+\textbf{Protocol version.} \placeholder{version and date}.
+
+\textbf{Funding.} \placeholder{funder and role}. The funder has \placeholder{no role or a stated role} in design, analysis, interpretation or publication.
+
+\section{Introduction}
+\subsection{Background and rationale}
+% SPIRIT item 5: background and rationale.
+State the burden of \placeholder{condition}, the evidence for \placeholder{intervention}, and the gap. Cite the background with \citep{synth2020spirit,synth2024methods}. Explain why a randomised trial is needed now.
+
+\subsection{Objectives and hypothesis}
+% SPIRIT item 6: objectives.
+The primary objective is to estimate the effect of \placeholder{intervention} on \placeholder{primary outcome} at \placeholder{time point} compared with \placeholder{comparator}. The primary hypothesis is \placeholder{directional hypothesis}. Secondary objectives are \placeholder{objective 1} and \placeholder{objective 2}.
+
+\section{Methods}
+\subsection{Trial design}
+% SPIRIT item 7: trial design.
+This is a \placeholder{parallel-group, superiority} randomised controlled trial with a \placeholder{1:1} allocation ratio. The trial will be conducted at \placeholder{number} sites in \placeholder{country}. The total duration is \placeholder{months} months.
+
+\subsection{Study setting and participants}
+% SPIRIT items 8-10: setting, eligibility, recruitment.
+Participants will be recruited from \placeholder{setting}. Inclusion criteria are \placeholder{inclusion criteria}; exclusion criteria are \placeholder{exclusion criteria}. Recruitment will use \placeholder{method} and will run from \placeholder{start date} to \placeholder{end date}.
+
+\subsection{Interventions}
+% SPIRIT item 11: interventions.
+The intervention group will receive \placeholder{intervention}, delivered by \placeholder{provider}, at \placeholder{dose and schedule}, for \placeholder{duration}. The comparator group will receive \placeholder{comparator}. Adherence will be measured by \placeholder{method}. Concomitant care will be \placeholder{permitted or restricted}.
+
+\subsection{Outcomes}
+% SPIRIT item 12: outcomes.
+The primary outcome is \placeholder{primary outcome}, measured at \placeholder{time point} with \placeholder{instrument}. Secondary outcomes are \placeholder{secondary outcome 1}, \placeholder{secondary outcome 2} and \placeholder{secondary outcome 3}. Safety outcomes are \placeholder{safety outcome 1} and \placeholder{safety outcome 2}.
+
+\subsection{Sample size}
+% SPIRIT item 14: sample size.
+The sample size was calculated for a two-sided alpha of \placeholder{0.05} and power of \placeholder{0.80}. Assuming a \placeholder{control risk} in the comparator group and a \placeholder{target risk} in the intervention group, \placeholder{N per group} participants per group are required. Allowing for \placeholder{dropout percentage} dropout, we will recruit \placeholder{N total} participants.
+
+\subsection{Randomisation and blinding}
+% SPIRIT items 15-17: allocation, implementation, blinding.
+The allocation sequence will be generated by \placeholder{method} in permuted blocks of \placeholder{block size}, stratified by \placeholder{factor}. Allocation will be concealed with \placeholder{method}. Participants, care providers and outcome assessors will be \placeholder{blinded or not blinded}. If blinding is not possible, state who will be blinded and how detection bias will be limited.
+
+\subsection{Data collection and management}
+% SPIRIT items 18-19: data collection, data management.
+Data will be collected at \placeholder{time points} using \placeholder{instrument}. Source documents will be kept at \placeholder{location}. Data will be entered into \placeholder{system}, checked for range and consistency, and stored for \placeholder{years}. A data-management plan is available at \placeholder{reference}.
+
+\subsection{Statistical methods}
+% SPIRIT item 20: statistical methods.
+The primary analysis will follow the intention-to-treat principle. The primary effect will be estimated with \placeholder{model}, reported as \placeholder{effect measure} with a 95\% confidence interval. Missing data will be handled by \placeholder{multiple imputation} with \placeholder{m} imputations. Prespecified subgroup analyses are \placeholder{subgroup 1} and \placeholder{subgroup 2}. No interim efficacy analysis is planned; safety will be reviewed by \placeholder{committee}.
+
+\subsection{Monitoring and harms}
+% SPIRIT items 21-22: monitoring, harms.
+An independent data-monitoring committee will review \placeholder{data} at \placeholder{intervals}. Adverse events will be recorded from consent to \placeholder{end point}, graded with \placeholder{scale}, and reported to \placeholder{body} within \placeholder{timeframe}.
+
+\subsection{Ethics and dissemination}
+% SPIRIT items 23-31: ethics, consent, confidentiality, conflicts, access, dissemination.
+The protocol will be approved by \placeholder{ethics committee} before recruitment. Written informed consent will be obtained from every participant. Data will be de-identified and stored on \placeholder{secure system}. Results will be published in a peer-reviewed journal and reported to \placeholder{registry} within \placeholder{timeframe}, regardless of direction.
+
+\section{Milestones and schedule}
+% SPIRIT item 13: participant timeline. Item 33: milestones.
+Table \ref{tab:milestones} reports the planned milestones. Table \ref{tab:schedule} reports the schedule of assessments.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic protocol milestones.}
+\label{tab:milestones}
+\begin{tabular}{@{}p{6.4cm}p{3.2cm}p{4.0cm}@{}}
+\toprule
+Milestone & Target date & Deliverable \\
+\midrule
+Protocol approval & \placeholder{month year} & Approved protocol \\
+First participant in & \placeholder{month year} & Site activation \\
+Recruitment complete & \placeholder{month year} & Target sample reached \\
+Primary analysis & \placeholder{month year} & Statistical report \\
+Manuscript submission & \placeholder{month year} & Submitted report \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{longtable}{@{}lccccc@{}}
+\caption{Synthetic schedule of assessments.}\label{tab:schedule}\\
+\toprule
+Assessment & Screening & Baseline & Visit 1 & Visit 2 & Close-out \\
+\midrule
+\endfirsthead
+\toprule
+Assessment & Screening & Baseline & Visit 1 & Visit 2 & Close-out \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Informed consent & X & & & & \\
+Eligibility check & X & & & & \\
+Demographics & & X & & & \\
+Primary outcome & & X & X & X & X \\
+Secondary outcomes & & X & X & X & X \\
+Adverse events & & & X & X & X \\
+Adherence check & & & X & X & X \\
+\bottomrule
+\end{longtable}
+
+\section{Discussion}
+% SPIRIT item 32: discussion.
+State the potential contribution of the trial, the main methodological strengths and the limitations. Discuss how the results will inform practice or future research without assuming the trial will be positive.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

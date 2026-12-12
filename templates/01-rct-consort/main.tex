@@ -1,0 +1,146 @@
+% ---------------------------------------------------------------------------
+% Template 01: Randomised controlled trial (CONSORT 2010 structure)
+% All data are synthetic placeholders. No real participants or institutions.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{A Synthetic Randomised Controlled Trial of a Placeholder Intervention in Adults with a Placeholder Condition: A Journal-Neutral Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution} \and \synthetic{} Co-Investigator Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a CONSORT-structured randomised controlled trial report. It contains no real participants and no clinical findings.
+
+\textbf{Methods.} Adults with \placeholder{condition} were randomly assigned in a 1:1 ratio to \placeholder{intervention} or \placeholder{comparator}. The primary outcome was \placeholder{primary outcome} at \placeholder{time point}. Secondary outcomes included \placeholder{secondary outcome 1} and \placeholder{secondary outcome 2}. The planned sample size was \placeholder{N} participants, allowing for \placeholder{dropout percentage} dropout.
+
+\textbf{Results.} A total of \placeholder{N randomised} participants were randomised and \placeholder{N analysed} were analysed. The primary outcome occurred in \placeholder{n intervention} of \placeholder{N intervention} participants in the intervention group and \placeholder{n comparator} of \placeholder{N comparator} in the comparator group (risk ratio \placeholder{RR}, 95\% CI \placeholder{CI low} to \placeholder{CI high}; P = \placeholder{P}).
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every placeholder with prospectively collected data and report the trial against all CONSORT items.
+
+\textbf{Registration.} \placeholder{registry name and number, or state that the trial was not registered}.
+\end{abstract}
+
+\section{Introduction}
+% CONSORT item 2a: scientific background and explanation of rationale.
+% CONSORT item 2b: specific objectives or hypotheses.
+Write two to four paragraphs. The first states the clinical problem and what is already known. The second states the gap. The third states the objective and the primary hypothesis. Cite the background evidence with \citep{synth2024consort,synth2024methods}. Do not describe results in the Introduction.
+
+\section{Methods}
+\subsection{Trial design}
+% CONSORT item 3a: description of trial design, allocation ratio and framework.
+This was a \placeholder{parallel-group} randomised controlled trial with a \placeholder{1:1} allocation ratio. The trial used a \placeholder{superiority} framework. Report any changes to the design after commencement and the reason.
+
+\subsection{Participants}
+% CONSORT item 4a: eligibility criteria. Item 4b: settings and locations.
+Eligible participants were adults aged \placeholder{age range} with \placeholder{condition} who met \placeholder{inclusion criteria} and did not meet \placeholder{exclusion criteria}. Participants were recruited from \placeholder{setting} between \placeholder{start date} and \placeholder{end date}.
+
+\subsection{Interventions}
+% CONSORT item 5: interventions for each group with sufficient detail to allow replication.
+The intervention group received \placeholder{intervention}, delivered by \placeholder{provider}, for \placeholder{duration}. The comparator group received \placeholder{comparator}. Concomitant care was \placeholder{permitted or restricted}. Report adherence and any protocol deviations.
+
+\subsection{Outcomes}
+% CONSORT item 6a: primary and secondary outcomes, with measurement time points.
+The primary outcome was \placeholder{primary outcome}, measured at \placeholder{time point} using \placeholder{instrument}. Secondary outcomes were \placeholder{secondary outcome 1}, \placeholder{secondary outcome 2} and \placeholder{secondary outcome 3}. All outcomes were prespecified in the protocol.
+
+\subsection{Sample size}
+% CONSORT item 7a: how the sample size was determined. Item 7b: interim analyses.
+The sample size was calculated for a \placeholder{two-sided} alpha of \placeholder{0.05} and power of \placeholder{0.80}, assuming a \placeholder{control event risk} in the comparator group and a \placeholder{target risk} in the intervention group. The calculation required \placeholder{N per group} per group; allowing for \placeholder{dropout percentage} dropout, the target was \placeholder{N total} participants.
+
+\subsection{Randomisation and blinding}
+% CONSORT items 8a-9: sequence generation, allocation concealment, implementation, blinding.
+The allocation sequence was generated by \placeholder{method} in permuted blocks of \placeholder{block size}. Allocation was concealed with \placeholder{method}. \placeholder{Who} generated the sequence, \placeholder{who} enrolled participants and \placeholder{who} assigned them. Participants, care providers and outcome assessors were \placeholder{blinded or not blinded} to allocation.
+
+\subsection{Statistical methods}
+% CONSORT item 12a: statistical methods for primary and secondary outcomes.
+The primary analysis followed the \placeholder{intention-to-treat} principle. Binary outcomes were compared with a \placeholder{modified Poisson} model, reported as risk ratios with 95\% confidence intervals. Continuous outcomes were compared with \placeholder{analysis of covariance}, adjusted for \placeholder{baseline covariates}. Missing data were handled by \placeholder{multiple imputation} with \placeholder{m} imputations. A two-sided P value below 0.05 was considered statistically significant. No adjustment for multiple comparisons was applied to secondary outcomes; interpret them as exploratory.
+
+\section{Results}
+\subsection{Participant flow}
+% CONSORT item 13a: participant flow through each stage. Item 13b: losses and exclusions.
+Of \placeholder{N assessed} participants assessed, \placeholder{N randomised} were randomised: \placeholder{N intervention} to the intervention group and \placeholder{N comparator} to the comparator group. \placeholder{N lost} were lost to follow-up and \placeholder{N excluded} were excluded from the primary analysis. The flow is summarised in Figure \placeholder{1} (placeholder).
+
+\subsection{Baseline data}
+% CONSORT item 15: baseline demographic and clinical characteristics for each group.
+Table \ref{tab:baseline} reports baseline characteristics by group. Values are synthetic and are shown only to demonstrate the table structure.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic baseline characteristics by allocation group.}
+\label{tab:baseline}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Characteristic & Intervention (n = \placeholder{N}) & Comparator (n = \placeholder{N}) & Standardised difference \\
+\midrule
+Age, years, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & \placeholder{0.00} \\
+Female sex, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0.00} \\
+Body mass index, median [Q1, Q3] & \placeholder{00.0} [00.0, 00.0] & \placeholder{00.0} [00.0, 00.0] & \placeholder{0.00} \\
+Comorbidity present, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0.00} \\
+Baseline score, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & \placeholder{0.00} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Outcomes and estimation}
+% CONSORT item 17a: for each outcome, results per group, effect size and precision.
+Table \ref{tab:outcomes} reports the primary and secondary outcomes. The primary outcome occurred in \placeholder{n} of \placeholder{N} participants in the intervention group and \placeholder{n} of \placeholder{N} in the comparator group. The unadjusted risk ratio was \placeholder{RR} (95\% CI \placeholder{CI low} to \placeholder{CI high}). The absolute risk difference was \placeholder{ARD} percentage points (95\% CI \placeholder{ARD low} to \placeholder{ARD high}).
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic primary and secondary outcomes by allocation group.}
+\label{tab:outcomes}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Outcome & Intervention & Comparator & Effect (95\% CI) & P value \\
+\midrule
+Primary binary outcome, n/N (\%) & \placeholder{00/00} (00.0) & \placeholder{00/00} (00.0) & RR \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) & \placeholder{0.000} \\
+Continuous outcome, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & MD \placeholder{0.0} (\placeholder{0.0} to \placeholder{0.0}) & \placeholder{0.000} \\
+Secondary binary outcome, n/N (\%) & \placeholder{00/00} (00.0) & \placeholder{00/00} (00.0) & RR \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) & \placeholder{0.000} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Harms}
+% CONSORT item 19: all important harms or unintended effects in each group.
+Report serious and non-serious adverse events by group, with counts and denominators. Do not report only the events that reached statistical significance.
+
+\section{Discussion}
+% CONSORT item 20: limitations, generalisability, interpretation.
+State the principal finding in one sentence, then compare it with the existing literature. Discuss the limitations of the design, the population and the analysis. Distinguish statistical significance from clinical importance. Do not introduce new results in the Discussion.
+
+\section{Other information}
+% CONSORT items 23-25: registration, protocol, funding.
+\textbf{Registration.} \placeholder{registry and number}.\\
+\textbf{Protocol.} \placeholder{protocol version and access statement}.\\
+\textbf{Funding.} \placeholder{funder and role}.\\
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Data availability.} \placeholder{statement}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

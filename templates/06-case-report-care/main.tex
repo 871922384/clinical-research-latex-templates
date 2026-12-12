@@ -1,0 +1,110 @@
+% ---------------------------------------------------------------------------
+% Template 06: Case report (CARE structure)
+% All details are synthetic placeholders. No real patient or institution.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{A Synthetic Case Report of a Placeholder Presentation: A CARE-Structured Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Introduction.} This is a synthetic demonstration of a CARE-structured case report. It contains no real patient and no clinical findings.
+
+\textbf{Patient concerns.} A \placeholder{age}-year-old \placeholder{sex} presented with \placeholder{presenting complaint} of \placeholder{duration}.
+
+\textbf{Diagnosis and interventions.} The working diagnosis was \placeholder{diagnosis}; the final diagnosis was \placeholder{final diagnosis}. Management included \placeholder{intervention}.
+
+\textbf{Outcomes.} At \placeholder{follow-up time}, the patient was \placeholder{outcome status}.
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every placeholder with verified case details, obtain consent and remove all identifiers.
+\end{abstract}
+
+\section{Introduction}
+% CARE items 1-3: title, key words, abstract, introduction.
+State why this case is worth reporting: a rare presentation, an unusual course, a diagnostic trap or a teaching point. Cite the background with \citep{synth2021care,synth2024methods}. Do not claim that one case establishes efficacy or causation.
+
+\section{Patient information}
+% CARE items 5-7: patient information, clinical findings, timeline.
+A \placeholder{age}-year-old \placeholder{sex} with \placeholder{relevant history} presented with \placeholder{presenting complaint} of \placeholder{duration}. Relevant comorbidities were \placeholder{comorbidity}; relevant medications were \placeholder{medication}. Family history was \placeholder{family history}. The patient's own goals and concerns were \placeholder{patient perspective}.
+
+\section{Clinical findings}
+% CARE item 6: physical examination and clinical findings.
+On examination, vital signs were \placeholder{vital signs}. The relevant positive findings were \placeholder{positive findings}; relevant negative findings were \placeholder{negative findings}. Report the examination in enough detail to let a reader judge the presentation.
+
+\section{Timeline}
+% CARE item 7: timeline.
+Table \ref{tab:timeline} reports the synthetic timeline. Use relative days or de-identified dates, never a full date of birth or an exact admission date.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic CARE timeline.}
+\label{tab:timeline}
+\begin{tabular}{@{}p{2.2cm}p{8.0cm}p{3.2cm}@{}}
+\toprule
+Time & Event & Outcome \\
+\midrule
+Day 0 & Presented with \placeholder{presenting complaint} & \placeholder{initial status} \\
+Day 1 & \placeholder{test or examination} & \placeholder{result} \\
+Day 3 & \placeholder{intervention} & \placeholder{response} \\
+Day 7 & \placeholder{repeat assessment} & \placeholder{status} \\
+Month 1 & \placeholder{follow-up} & \placeholder{status} \\
+Month 6 & \placeholder{final follow-up} & \placeholder{status} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Diagnostic assessment}
+% CARE item 8: diagnostic methods, challenges, reasoning.
+The differential diagnosis included \placeholder{differential 1}, \placeholder{differential 2} and \placeholder{differential 3}. The diagnostic reasoning was \placeholder{reasoning}. Investigations showed \placeholder{investigation findings}. The final diagnosis was \placeholder{final diagnosis}. State the diagnostic challenge explicitly; this is often the teaching point.
+
+\section{Therapeutic intervention}
+% CARE item 9: interventions, administration, changes.
+The patient received \placeholder{intervention}, at \placeholder{dose and schedule}, for \placeholder{duration}. The rationale was \placeholder{rationale}. Alternatives considered were \placeholder{alternative 1} and \placeholder{alternative 2}. Report any change to the plan and the reason.
+
+\section{Follow-up and outcomes}
+% CARE items 10-12: follow-up, outcomes, patient perspective.
+At \placeholder{follow-up time}, the patient was \placeholder{outcome status}. Patient-reported outcomes were \placeholder{patient-reported outcome}. The patient's perspective on the care was \placeholder{perspective}. Report both desirable and undesirable outcomes.
+
+\section{Discussion}
+% CARE item 13: strengths and limitations, rationale for conclusions.
+Summarise the teaching point, compare the case with the literature and state the limitations of a single-case report. Discuss what cannot be inferred from one case. Do not generalise the outcome to other patients.
+
+\section{Informed consent}
+% CARE item 4: informed consent.
+Written informed consent for publication of this case report was obtained from the patient or a legally authorised representative on \placeholder{date}. The consent covered the clinical details and any images. A copy of the consent form is available to the editor on request. All identifiers have been removed.
+
+\section{Other information}
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Funding.} \placeholder{statement}.\\
+\textbf{Data availability.} \placeholder{statement}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

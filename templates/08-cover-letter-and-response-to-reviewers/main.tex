@@ -1,0 +1,117 @@
+% ---------------------------------------------------------------------------
+% Template 08: Cover letter and point-by-point response to reviewers
+% All names, numbers and comments are synthetic placeholders.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{Synthetic Cover Letter and Point-by-Point Response to Reviewers: A Journal-Neutral Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section*{Cover letter}
+
+\placeholder{Date}
+
+\placeholder{Editor name}\\
+\placeholder{Journal name}\\
+\placeholder{Editorial office address}
+
+Dear \placeholder{Editor name},
+
+We are pleased to submit our manuscript entitled ``\placeholder{Manuscript title}'' for consideration as a \placeholder{research article} in \placeholder{Journal name}. The manuscript ID is \placeholder{manuscript ID}.
+
+\textbf{What the study adds.} In one or two sentences, state the question, the design and the main finding. Avoid adjectives that the data do not support. For example: ``In a synthetic cohort of \placeholder{N} participants, \placeholder{exposure} was associated with \placeholder{outcome} after adjustment for \placeholder{covariates}.''
+
+\textbf{Why it fits the journal.} State the journal's scope in your own words and explain how the manuscript serves that readership. Do not claim that the journal is the only appropriate venue.
+
+\textbf{Reporting and ethics.} The manuscript follows the \placeholder{CONSORT, STROBE, PRISMA 2020, STARD 2015, TRIPOD, CARE or SPIRIT} guideline, with reporting principles informed by \citep{synth2022reporting}. Ethics approval was granted by \placeholder{committee} (reference \placeholder{number}). The trial or review was registered as \placeholder{registry and number}. All authors have approved the submitted version.
+
+\textbf{Originality and conflicts.} The work is original, is not under consideration elsewhere, and has not been published previously. The authors declare \placeholder{no competing interests or the stated interests}. Funding was \placeholder{funder and role}.
+
+\textbf{Suggested reviewers.} \placeholder{Reviewer 1 name and affiliation}; \placeholder{Reviewer 2 name and affiliation}. We request that \placeholder{name} is not invited because \placeholder{reason}. This request does not assume that the editor must follow it.
+
+We confirm that all data are synthetic placeholders in this template and that no patient identifiers are included. Thank you for considering the manuscript.
+
+Yours sincerely,
+
+\placeholder{Corresponding author name}\\
+\placeholder{Institution}\\
+\placeholder{Email}\\
+\placeholder{Postal address}
+
+\newpage
+\section*{Point-by-point response to reviewers}
+
+We thank the editor and both reviewers for their careful reading. Below we reproduce each comment and describe the change made. Page and line numbers refer to the revised manuscript. Changes are marked in the tracked-changes file and summarised in the clean file.
+
+\begin{longtable}{@{}p{0.44\textwidth}p{0.50\textwidth}@{}}
+\caption{Synthetic point-by-point response table.}\label{tab:response}\\
+\toprule
+Reviewer comment & Response and change \\
+\midrule
+\endfirsthead
+\toprule
+Reviewer comment & Response and change \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+\textbf{Reviewer 1, comment 1.} The introduction does not state the gap clearly. &
+We agree. We rewrote the final paragraph of the Introduction to state the gap in one sentence and to align the objective with the primary outcome (page \placeholder{2}, lines \placeholder{00}-\placeholder{00}). \\
+\textbf{Reviewer 1, comment 2.} The sample size calculation is incomplete. &
+We added the assumed control risk, the target risk, the alpha, the power and the dropout adjustment. The revised paragraph now reports every input needed to reproduce the calculation (page \placeholder{5}, lines \placeholder{00}-\placeholder{00}). \\
+\textbf{Reviewer 1, comment 3.} Please justify the choice of adjustment variables. &
+We added a paragraph explaining that covariates were selected a priori from the published literature and clinical reasoning, not by univariable screening. We also added a sensitivity analysis with a reduced adjustment set (page \placeholder{7}, lines \placeholder{00}-\placeholder{00}). \\
+\textbf{Reviewer 2, comment 1.} The flow of participants is difficult to follow. &
+We added a flow description and a table with counts at each stage. The counts now satisfy the conservation identities reported in the table footnote (page \placeholder{6}, Table \placeholder{1}). \\
+\textbf{Reviewer 2, comment 2.} The discussion overstates the findings. &
+We removed causal language and added a paragraph on the limitations of the design. The conclusion now states the association and calls for confirmation in an independent study (page \placeholder{11}, lines \placeholder{00}-\placeholder{00}). \\
+\textbf{Reviewer 2, comment 3.} Please add a reporting checklist. &
+We added the completed \placeholder{guideline} checklist as Supplementary File \placeholder{S1} and cited it in the Methods. The checklist follows the published item numbering and reports the page for each item. \\
+\textbf{Editor, comment 1.} Please clarify data availability. &
+We added a data-availability statement. The de-identified analytic dataset and the analysis code are available at \placeholder{repository} under \placeholder{license}. No patient-level identifiers are included. \\
+\end{longtable}
+
+\section*{Revision summary}
+
+\begin{itemize}
+  \item Main text: \placeholder{number} changes across \placeholder{number} pages.
+  \item Figures: \placeholder{number} revised, \placeholder{number} added.
+  \item Tables: \placeholder{number} revised, \placeholder{number} added.
+  \item Supplementary files: \placeholder{number} added.
+  \item Reporting checklist: \placeholder{guideline}, completed and page-mapped.
+\end{itemize}
+
+We believe the revised manuscript is stronger for these changes and hope it is now suitable for publication. We are happy to respond to any further request.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

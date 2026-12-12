@@ -1,0 +1,146 @@
+% ---------------------------------------------------------------------------
+% Template 02: Observational study (cohort, case-control or cross-sectional)
+% Structure follows STROBE. All data are synthetic placeholders.
+% Compile with pdflatex + bibtex (see Makefile).
+% ---------------------------------------------------------------------------
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\placeholder}[1]{\texttt{[#1]}}
+\newcommand{\synthetic}{\textsc{Synthetic}}
+
+\title{\textbf{A Synthetic Observational Study of a Placeholder Exposure and a Placeholder Outcome: A STROBE-Structured Template}}
+\author{\synthetic{} Author Group\\\placeholder{Institution}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\textbf{Background.} This is a synthetic demonstration of a STROBE-structured observational study report. It contains no real participants and no clinical findings.
+
+\textbf{Methods.} We conducted a \placeholder{cohort, case-control or cross-sectional} study in \placeholder{setting} between \placeholder{start date} and \placeholder{end date}. The exposure was \placeholder{exposure}; the outcome was \placeholder{outcome}. We estimated \placeholder{effect measure} using \placeholder{model}, adjusted for \placeholder{covariates}.
+
+\textbf{Results.} The analytic sample included \placeholder{N} participants. The outcome occurred in \placeholder{n exposed} of \placeholder{N exposed} exposed participants and \placeholder{n unexposed} of \placeholder{N unexposed} unexposed participants. The adjusted \placeholder{effect measure} was \placeholder{estimate} (95\% CI \placeholder{CI low} to \placeholder{CI high}).
+
+\textbf{Conclusions.} This template illustrates the required structure only. Replace every placeholder with real study data and report all STROBE items, including the limitations of observational inference.
+\end{abstract}
+
+\section{Introduction}
+% STROBE item 2: background and rationale. Item 3: objectives.
+State what is known, what is uncertain and why the exposure-outcome question matters. Then state the objective and, if prespecified, the hypothesis. Cite the background evidence with \citep{synth2024strobe,synth2024methods}. Avoid causal language that the design cannot support.
+
+\section{Methods}
+\subsection{Study design}
+% STROBE item 4: present key elements of study design early in the paper.
+This was a \placeholder{prospective cohort} study. State the design explicitly in the first paragraph and give the rationale for choosing it over a trial or a different observational design.
+
+\subsection{Setting and participants}
+% STROBE item 5: setting, locations, dates. Item 6: eligibility, sources, selection.
+Participants were recruited from \placeholder{setting} between \placeholder{start date} and \placeholder{end date}. Eligible participants were \placeholder{eligibility criteria}. We excluded \placeholder{exclusion criteria}. For a case-control design, state how cases and controls were selected and matched; for a cross-sectional design, state the sampling frame and response proportion.
+
+\subsection{Variables}
+% STROBE item 7: outcomes, exposures, predictors, confounders, effect modifiers.
+The exposure was \placeholder{exposure}, defined as \placeholder{definition}. The outcome was \placeholder{outcome}, ascertained by \placeholder{method}. Prespecified confounders were \placeholder{confounder 1}, \placeholder{confounder 2} and \placeholder{confounder 3}. Prespecified effect modifiers were \placeholder{modifier 1} and \placeholder{modifier 2}.
+
+\subsection{Data sources and measurement}
+% STROBE item 8: data sources and measurement methods.
+Data came from \placeholder{source}. State whether exposure and outcome were measured independently, whether assessors were blinded, and what was done to reduce measurement error.
+
+\subsection{Bias}
+% STROBE item 9: efforts to address potential sources of bias.
+Describe selection bias, information bias and confounding, and the specific design or analysis choices made to address each. Do not claim that adjustment removes all confounding.
+
+\subsection{Study size}
+% STROBE item 10: how the study size was arrived at.
+The study size was determined by \placeholder{available data, power calculation or precision target}. Report the number of participants screened and the number in the analytic sample.
+
+\subsection{Statistical methods}
+% STROBE items 12-17: statistical methods, subgroups, sensitivity analyses.
+Continuous variables were summarised as mean (SD) or median [Q1, Q3]. Categorical variables were summarised as n (\%). The association between exposure and outcome was estimated with \placeholder{linear, logistic, Poisson or Cox} regression, reported as \placeholder{effect measure} with 95\% confidence intervals. Covariates were selected a priori. Missing data were handled by \placeholder{complete-case analysis or multiple imputation}. Prespecified sensitivity analyses were \placeholder{analysis 1} and \placeholder{analysis 2}.
+
+\section{Results}
+\subsection{Participants}
+% STROBE item 13: numbers at each stage, reasons for non-participation.
+Of \placeholder{N screened} participants screened, \placeholder{N eligible} were eligible and \placeholder{N analysed} were included in the analytic sample. The main reasons for exclusion were \placeholder{reason 1} and \placeholder{reason 2}. A flow description belongs here even when no figure is used.
+
+\subsection{Descriptive data}
+% STROBE item 14: characteristics and missing data.
+Table \ref{tab:characteristics} reports characteristics by exposure group. Report the number and proportion of missing values for every variable used in the model.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic characteristics by exposure group.}
+\label{tab:characteristics}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Characteristic & Exposed (n = \placeholder{N}) & Unexposed (n = \placeholder{N}) & Missing, n \\
+\midrule
+Age, years, mean (SD) & \placeholder{00.0} (00.0) & \placeholder{00.0} (00.0) & \placeholder{0} \\
+Female sex, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0} \\
+Comorbidity, n (\%) & \placeholder{00} (00.0) & \placeholder{00} (00.0) & \placeholder{0} \\
+Baseline score, median [Q1, Q3] & \placeholder{00.0} [00.0, 00.0] & \placeholder{00.0} [00.0, 00.0] & \placeholder{0} \\
+Follow-up time, years, median [Q1, Q3] & \placeholder{0.0} [0.0, 0.0] & \placeholder{0.0} [0.0, 0.0] & \placeholder{0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Outcome data}
+% STROBE item 15: numbers of outcome events or summary measures over time.
+Report the number of events, the person-time at risk and the cumulative incidence or prevalence, by exposure group. For a cross-sectional study, report the prevalence with its denominator.
+
+\subsection{Main results}
+% STROBE item 16: unadjusted and adjusted estimates with precision.
+Table \ref{tab:model} reports the unadjusted and adjusted association. The adjusted estimate changed by \placeholder{amount} after adjustment, which suggests \placeholder{interpretation}. Report the confidence interval, not only the P value.
+
+\begin{table}[htbp]
+\centering
+\caption{Synthetic association between exposure and outcome.}
+\label{tab:model}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Effect measure (95\% CI) & P value & Adjustments \\
+\midrule
+Unadjusted & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) & \placeholder{0.000} & None \\
+Adjusted & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) & \placeholder{0.000} & Age, sex, comorbidity \\
+Sensitivity analysis & \placeholder{0.00} (\placeholder{0.00} to \placeholder{0.00}) & \placeholder{0.000} & \placeholder{specify} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Other analyses}
+% STROBE item 17: subgroup and interaction analyses, with rationale.
+Report prespecified subgroup analyses and tests for interaction. Label post hoc analyses as exploratory. Do not present a subgroup finding as a confirmed effect.
+
+\section{Discussion}
+% STROBE items 18-21: key results, limitations, interpretation, generalisability.
+Summarise the principal finding, compare it with previous work, and discuss the direction and magnitude of plausible bias. Distinguish association from causation. State the limits to generalisability and the implications for future research.
+
+\section{Other information}
+% STROBE item 22: funding.
+\textbf{Funding.} \placeholder{funder and role}.\\
+\textbf{Competing interests.} \placeholder{statement}.\\
+\textbf{Data availability.} \placeholder{statement}.\\
+\textbf{Ethics.} \placeholder{approval statement and reference}.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

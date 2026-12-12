@@ -1,0 +1,25 @@
+# LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Built PDFs are generated locally and are not committed
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS and editor noise
+.DS_Store
+.vscode/
+.idea/

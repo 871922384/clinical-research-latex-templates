@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these templates in teaching or tooling, please cite this repository."
+title: "Clinical Research LaTeX Templates"
+abstract: "Eight journal-neutral LaTeX templates for clinical research manuscripts, protocols, cover letters and point-by-point reviewer responses, with synthetic example data and pdflatex-verified builds."
+type: software
+authors:
+  - name: "JiYan Research (绵阳市君时安医疗科技有限公司)"
+    website: "https://global.jikeyan.cn/en/"
+repository-code: "https://github.com/871922384/clinical-research-latex-templates"
+url: "https://github.com/871922384/clinical-research-latex-templates"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-12"
+keywords:
+  - clinical research
+  - LaTeX
+  - CONSORT
+  - STROBE
+  - PRISMA 2020
+  - STARD 2015
+  - TRIPOD
+  - CARE
+  - SPIRIT
+  - reproducible research
